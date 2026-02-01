@@ -59,6 +59,11 @@ R1(config-line)# transport input ssh
   ├── ssh-login.png
   └── real-device-lab.jpg
 
+## 📸 Lab Screenshots
+
+![SSH Configuration](images/ssh-config.png)
+![SSH Login Test](images/ssh-login.png)
+
 
 
 
